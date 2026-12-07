@@ -9,3 +9,4 @@ This documentation assumes you have a basic understanding of **JavaScript**. Add
 
 
 Wish you a happy learning!
+index.html:

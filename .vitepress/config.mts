@@ -13,6 +13,7 @@ const SECTIONS: Record<string, string> = {
 	docs: "Plugin docs",
 	"user-guide": "User guide",
 	tutorials: "Tutorials",
+	plugins: "Plugin directory",
 };
 // Filled while pages render, then drawn once the build is done.
 const ogCards = new Map<string, OgCard>();
@@ -101,6 +102,7 @@ export default defineConfig({
 				nav: [
 					{ text: "Home", link: "/" },
 					{ text: "User Guide", link: "/user-guide/" },
+					{ text: "Plugins", link: "/plugins" },
 					{ text: "Plugin Docs", link: "/docs" },
 					{ text: "Tutorials", link: "/tutorials" },
 				],
